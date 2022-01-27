@@ -1,4 +1,3 @@
-# DXVK with macOS Compatibility
 ## Installation
 1. Download a package either from the [Releases](https://github.com/martino2k6/dxvk/releases) or [Actions](https://github.com/martino2k6/dxvk/actions) (actions are more likely to be bleeding edge and thus unstable)
 2. Enable the _DXVK Backend for D3D11_ option in the CrossOver Bottle Settings to set up the necessary Wine library overrides
