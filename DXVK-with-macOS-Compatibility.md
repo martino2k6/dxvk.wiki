@@ -1,5 +1,7 @@
 # Background
-https://github.com/doitsujin/dxvk/wiki
+This repository contains DXVK with changes that make it usable on macOS.
+
+Have a look [here](https://github.com/doitsujin/dxvk/wiki) for technical details on DXVK.
 
 # Installation
 1. Download a package either from the [Releases](https://github.com/martino2k6/dxvk/releases) or [Actions](https://github.com/martino2k6/dxvk/actions) (actions are more likely to be bleeding edge and thus unstable)
