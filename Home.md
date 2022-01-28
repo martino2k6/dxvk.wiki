@@ -16,3 +16,4 @@ N.B. The _DXVK Backend for D3D11_ setting will be disabled after the files are c
 * Original source: https://github.com/doitsujin/dxvk
 * MacOS compatibility: https://github.com/marzent/dxvk
 * Async patch: https://github.com/Sporif/dxvk-async
+* CrossOver DXVK patches: https://media.codeweavers.com/pub/crossover/source/
