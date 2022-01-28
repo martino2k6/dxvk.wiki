@@ -13,7 +13,7 @@ Have a look [here](https://github.com/doitsujin/dxvk/wiki) for technical details
 N.B. The _DXVK Backend for D3D11_ setting will be disabled after the files are copied over and CrossOver is restarted, as CrossOver checks the files to figure out whether the DXVK libraries are installed or the default WineD3D is being used. If you select the option then CrossOver's DXVK libraries will be installed, so it's like an easy revert.
 
 ## MoltenVK
-The patched build linked below should work better with the DXVK builds published on this project, but mileage may vary depending on the game. Always make a backup of the original libraries.
+The patched build linked below should work better with the DXVK builds published on this project, but mileage may vary depending on the game. Always make a backup of the original libraries, just in case.
 
 1. Download patched MoltenVK from https://github.com/Gcenx/MoltenVK/releases
 2. Copy `Package/Release/MoltenVK/dylib/macOS/libMoltenVK.dylib` from the downloaded package to `/Applications/Crossover.app/Contents/SharedSupport/CrossOver/lib64`
