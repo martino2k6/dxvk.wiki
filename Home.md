@@ -8,9 +8,14 @@ Have a look [here](https://github.com/doitsujin/dxvk/wiki) for technical details
 # Installation
 1. Download a package either from the [Releases](https://github.com/martino2k6/dxvk/releases) or [Actions](https://github.com/martino2k6/dxvk/actions) (actions are more likely to be bleeding edge and thus unstable)
 2. Enable the _DXVK Backend for D3D11_ option in the CrossOver Bottle Settings to set up the necessary Wine library overrides
-3. Copy all DLL files from the `x64` folder of the downloaded package to the Bottle's `windows/system32` directory, overwriting any existing files
+3. Copy all DLL files from the `x64` folder of the downloaded package to the Bottle's `/drive_c/windows/system32` directory, overwriting any existing files
 
 N.B. The _DXVK Backend for D3D11_ setting will be disabled after the files are copied over and CrossOver is restarted, as CrossOver checks the files to figure out whether the DXVK libraries are installed or the default WineD3D is being used. If you select the option then CrossOver's DXVK libraries will be installed, so it's like an easy revert.
+
+## MoltenVK
+1. Download patched MoltenVK from https://github.com/Gcenx/MoltenVK/releases
+2. Copy `Package/Release/MoltenVK/dylib/macOS/libMoltenVK.dylib` from the downloaded package to `/Applications/Crossover.app/Contents/SharedSupport/CrossOver/lib64`
+3. Restart CrossOver, if running
 
 # Credits
 * Original source: https://github.com/doitsujin/dxvk
