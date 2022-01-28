@@ -16,7 +16,7 @@ N.B. The _DXVK Backend for D3D11_ setting will be disabled after the files are c
 The patched builds linked below should work better with the DXVK builds published in this project, but mileage may vary depending on the game. Always make a backup of the original libraries, just in case.
 
 1. Download patched MoltenVK from https://github.com/Gcenx/MoltenVK/releases
-2. Copy `Package/Release/MoltenVK/dylib/macOS/libMoltenVK.dylib` from the downloaded package to `/Applications/Crossover.app/Contents/SharedSupport/CrossOver/lib64`
+2. Copy `Package/Release/MoltenVK/dylib/macOS/libMoltenVK.dylib` from the downloaded package to `/Applications/Crossover.app/Contents/SharedSupport/CrossOver/lib64`, overwriting the existing file
 3. Restart CrossOver, if running
 
 # Credits
