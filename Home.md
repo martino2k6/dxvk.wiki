@@ -1,4 +1,4 @@
-_**DXVK with macOS compatibility**_
+_**DXVK with macOS Wine compatibility**_
 
 # Intro
 This repository contains DXVK with changes that make it compatible with macOS.
