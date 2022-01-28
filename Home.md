@@ -1,5 +1,5 @@
 # Intro
-This repository contains DXVK with changes that make it usable on macOS.
+This repository contains DXVK with changes that make it compatible with macOS.
 
 Have a look [here](https://github.com/doitsujin/dxvk/wiki) for technical details on DXVK.
 
