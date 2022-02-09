@@ -19,6 +19,9 @@ The patched builds linked below should work better with the DXVK builds publishe
 2. Copy `Package/Release/MoltenVK/dylib/macOS/libMoltenVK.dylib` from the downloaded package to `/Applications/Crossover.app/Contents/SharedSupport/CrossOver/lib64`, overwriting the existing file
 3. Restart CrossOver, if running
 
+## Notes
+Do not report issues to CodeWeavers when using any of the above files. Only report issues to them when using the files packaged with CrossOver.
+
 # Credits
 * Original source: https://github.com/doitsujin/dxvk
 * MacOS compatibility: https://github.com/marzent/dxvk
