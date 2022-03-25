@@ -1,7 +1,7 @@
 _**DXVK with macOS Wine compatibility**_
 
 # Intro
-This repository contains DXVK with changes that make it play a bit nicer with macOS.
+This repository contains DXVK with changes and CrossOver patches that make it play a bit nicer with macOS.
 
 Have a look [here](https://github.com/doitsujin/dxvk/wiki) for technical details on DXVK.
 
