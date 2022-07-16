@@ -1,7 +1,7 @@
-_**DXVK with macOS Wine compatibility**_
+_**DXVK with macOS Wine changes**_
 
 # Intro
-This repository contains DXVK with changes and CrossOver patches that make it play a bit nicer with macOS.
+This repository contains DXVK with changes and CrossOver patches that make it play a bit nicer with some games under macOS.
 
 Have a look [here](https://github.com/doitsujin/dxvk/wiki) for technical details on DXVK.
 
@@ -20,10 +20,10 @@ The patched builds linked below should work better with the DXVK builds publishe
 3. Restart CrossOver, if running
 
 ## Notes
-Do not report issues to CodeWeavers when using any of the above files. Only report issues to them when using the files packaged with CrossOver.
+Do not report issues to CodeWeavers when using any of the above files. You are using these at your own risk. Only report issues to CodeWeavers when using the umodified files packaged with CrossOver.
 
 # Credits
 * Original source: https://github.com/doitsujin/dxvk
-* MacOS compatibility: https://github.com/marzent/dxvk
+* macOS-specific changes: https://github.com/marzent/dxvk
 * Async patch: https://github.com/Sporif/dxvk-async
 * CrossOver DXVK patches: https://media.codeweavers.com/pub/crossover/source/
